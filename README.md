@@ -96,10 +96,12 @@ I build practical automations, AI chatbots, full-stack web apps, and custom tool
 
 <div align="center">
 
-<img height="170em" src="https://github-readme-stats.vercel.app/api?username=Maliksouhildev&show_icons=true&theme=tokyonight&hide_border=true&include_all_commits=true" alt="GitHub Stats" />
-<img height="170em" src="https://github-readme-stats.vercel.app/api/top-langs/?username=Maliksouhildev&layout=compact&theme=tokyonight&hide_border=true" alt="Top Languages" />
+<img height="165" src="https://github-readme-stats.vercel.app/api?username=Maliksouhildev&show_icons=true&theme=tokyonight&hide_border=true" alt="GitHub Stats" />
+<img height="165" src="https://github-readme-stats.vercel.app/api/top-langs/?username=Maliksouhildev&layout=compact&theme=tokyonight&hide_border=true" alt="Top Languages" />
 
-<img src="https://streak-stats.demolab.com/?user=Maliksouhildev&theme=tokyonight&hide_border=true" alt="GitHub Streak" />
+<br />
+
+<img height="165" src="https://streak-stats.demolab.com/?user=Maliksouhildev&theme=tokyonight&hide_border=true" alt="GitHub Streak" />
 
 </div>
 
